@@ -14,8 +14,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc`**를 준비합니다. 1MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath '.\Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc'`
-2. xdeltaUI 같은 도구로 원본에 `Nobunaga_GB2_KO_v1.0.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" Nobunaga_GB2_KO_v1.0.xdelta "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc"`
+2. xdeltaUI 같은 도구로 원본에 `Nobunaga_GB2_KO_v1.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" Nobunaga_GB2_KO_v1.1.xdelta "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc"`
 3. 만들어진 ROM을 게임보이 컬러를 지원하는 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -26,10 +26,10 @@
 | 원본 ROM SHA-1 | `a61e35306405e41c03b98b162ee14442e77c0da1` |
 | 원본 ROM SHA-256 | `5a8eed524c12796f5b54208ce051a603b58bec6fc630e1a36b2121bff615683e` |
 | xdelta 크기 | 38,786 바이트 |
-| xdelta SHA-256 | `3d9e3f016a9afe2a16741d68f88de8846a8b5b07da9c495be77bcbffc4e6e992` |
+| xdelta SHA-256 | `40a5206c55f51b308265e9a9f89a3d7809b326a3308d8fccfa4d539b25601fe9` |
 | 결과 ROM 크기 | 1,048,576 바이트 |
-| 결과 ROM MD5 | `2714510cb413e181a249dcb69dfbfb61` |
-| 결과 ROM SHA-256 | `44707400e3e82d0504cb5625be937cc9548c9698162508c827c4c24b8db56728` |
+| 결과 ROM MD5 | `b9e0019da9a3e5460ef2ddd0b728ca93` |
+| 결과 ROM SHA-256 | `a2248dc5d3c5f6c2b237a20a30f3d8560443bbec30886758588fa100d42be05d` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)과 배터리 세이브**는 쓰지 말고 한글판에서 새로 시작하세요. 원본 세이브를 이어서 쓰는 것은 확인하지 않았습니다.
@@ -54,10 +54,11 @@
 
 ## 검증 범위
 화면 없이 구동하는 에뮬레이터(Gambatte 코어)로 확인했습니다.
-- 메시지 484개 가운데 291개는 자동 플레이로 게임을 진행하는 중에 나오는 것을 확인했습니다. 나머지는 도구로 하단 메시지 창에 바로 띄워 글자와 줄 너비를 보았습니다.
+- 메시지 484개 가운데 308개는 게임을 진행하는 중에 나오는 것을 확인했습니다. 나머지는 도구로 화면에 바로 띄워 글자와 줄 너비를 보았고, 대사와 전투 문구는 실제 말풍선과 전투창에 넣어 보았습니다. (v1.0 글의 291개는 집계 오류가 섞인 숫자였습니다)
 - 시나리오 2개, 여러 다이묘, 게임보이 컬러와 흑백 게임보이 모드로 자동 플레이를 돌렸고, 최종판에서 멈춤이나 글자 깨짐은 없었습니다.
 - 천하 통일에서 엔딩, 회사 로고까지 이어지는 흐름을 최종판으로 확인했습니다. **이때 다른 나라를 모두 차지한 것으로 바꾸는 치트를 썼습니다.**
-- 패배 엔딩, 엔딩의 「끝」 글자, 혼노지 이벤트는 도구로 바로 불러와 확인했습니다. 혼노지 이벤트는 문장 그림 8장 중 7장을 보았습니다.
+- 패배 엔딩, 엔딩의 「끝」 글자, 혼노지 이벤트는 도구로 바로 불러와 확인했습니다. 혼노지 이벤트는 문장 그림 8장을 모두 보았습니다.
+- 야전과 농성전(성문 공격과 방어)을 공격과 수비 양쪽에서 확인했습니다.
 - 저장하고 껐다 켠 뒤 불러오기, 2인용 시작, 설정 메뉴를 확인했습니다.
 
 정상 난이도로 나라를 하나씩 차지해 통일까지 플레이한 것은 아니며, **실기 동작은 확인하지 않았습니다.** 문제를 발견하면 Issues에 알려 주세요. 스크린샷을 함께 올려 주시면 빨리 고칠 수 있습니다.
@@ -72,7 +73,7 @@
 | ![전투 상황](docs/images/10_warinfo.png)<br>전투 상황 | ![부대 정보](docs/images/11_unit.png)<br>부대 정보 |
 | ![붙잡은 무장의 처우](docs/images/12_captive.png)<br>붙잡은 무장의 처우 | ![혼노지 이벤트](docs/images/13_honnoji.png)<br>혼노지 이벤트 |
 | ![천하 통일](docs/images/14_unify.png)<br>천하 통일 | ![통일 엔딩](docs/images/15_ending.png)<br>통일 엔딩 |
-| ![패배 엔딩](docs/images/16_defeat.png)<br>패배 엔딩 |  |
+| ![패배 엔딩](docs/images/16_defeat.png)<br>패배 엔딩 | ![농성전](docs/images/17_siege.png)<br>농성전 |
 
 전투와 자금 수치가 높은 화면은 확인용 치트를 쓴 것이고, 혼노지 이벤트와 패배 엔딩은 도구로 바로 불러온 것입니다. 통일 엔딩도 치트로 진행했습니다.
 
