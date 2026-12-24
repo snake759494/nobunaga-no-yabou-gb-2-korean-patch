@@ -1,0 +1,19 @@
+# 게임 원본·산출물 (배포하지 않음)
+*.gb
+*.gbc
+*.sav
+*.xdelta
+# 원본에서 뽑은 자료 (일본어 원문)
+tools/jp.json
+tools/jp.txt
+# 글꼴·외부 실행 파일
+*.ttf
+*.otf
+*.bdf
+*.exe
+*.dll
+*.zip
+tools/font/
+# 파이썬
+__pycache__/
+*.pyc
