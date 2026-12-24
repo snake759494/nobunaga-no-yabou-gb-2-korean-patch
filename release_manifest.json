@@ -1,8 +1,8 @@
 {
- "version": "v1.1",
+ "version": "v1.2",
  "date": "2026-12-24",
  "game": "Nobunaga no Yabou - Game Boy Ban 2 (Japan) / Game Boy Color",
- "asset": "Nobunaga_GB2_KO_v1.1.xdelta",
+ "asset": "Nobunaga_GB2_KO_v1.2.xdelta",
  "asset_size": 38786,
  "asset_sha256": "40a5206c55f51b308265e9a9f89a3d7809b326a3308d8fccfa4d539b25601fe9",
  "xdelta_options": "xdelta3 -e -0 (no compression)",

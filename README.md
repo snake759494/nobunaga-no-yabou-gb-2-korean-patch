@@ -14,8 +14,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc`**를 준비합니다. 1MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath '.\Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc'`
-2. xdeltaUI 같은 도구로 원본에 `Nobunaga_GB2_KO_v1.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" Nobunaga_GB2_KO_v1.1.xdelta "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc"`
+2. xdeltaUI 같은 도구로 원본에 `Nobunaga_GB2_KO_v1.2.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" Nobunaga_GB2_KO_v1.2.xdelta "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc"`
 3. 만들어진 ROM을 게임보이 컬러를 지원하는 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -54,11 +54,12 @@
 
 ## 검증 범위
 화면 없이 구동하는 에뮬레이터(Gambatte 코어)로 확인했습니다.
-- 메시지 484개 가운데 308개는 게임을 진행하는 중에 나오는 것을 확인했습니다. 나머지는 도구로 화면에 바로 띄워 글자와 줄 너비를 보았고, 대사와 전투 문구는 실제 말풍선과 전투창에 넣어 보았습니다. (v1.0 글의 291개는 집계 오류가 섞인 숫자였습니다)
+- 메시지 484개 가운데 435개를 게임 화면에서 확인했습니다. 드물게 나오는 문장은 시험용 롬에서 발생 조건을 강제로 열거나 게임의 표시 함수를 직접 불러 띄웠습니다. 나머지 49개는 문장으로 불러 쓰는 코드를 찾지 못했고, 일부는 그림으로 대신 표시됩니다. 이 49개는 도구로 띄워 글자와 줄 너비만 보았습니다.
 - 시나리오 2개, 여러 다이묘, 게임보이 컬러와 흑백 게임보이 모드로 자동 플레이를 돌렸고, 최종판에서 멈춤이나 글자 깨짐은 없었습니다.
 - 천하 통일에서 엔딩, 회사 로고까지 이어지는 흐름을 최종판으로 확인했습니다. **이때 다른 나라를 모두 차지한 것으로 바꾸는 치트를 썼습니다.**
 - 패배 엔딩, 엔딩의 「끝」 글자, 혼노지 이벤트는 도구로 바로 불러와 확인했습니다. 혼노지 이벤트는 문장 그림 8장을 모두 보았습니다.
-- 야전은 공격과 수비 양쪽에서, 농성전은 수비 쪽에서 확인했습니다. 성을 공격하는 쪽의 농성전은 해 보지 못했습니다.
+- 야전은 공격과 수비 양쪽에서, 농성전도 공격과 수비 양쪽에서 확인했습니다. 공격 쪽 농성전은 치트로 시작해 문 파괴와 함락 뒤의 처리까지 진행했습니다.
+- PyBoy에서도 부팅부터 다이묘 선택까지 글자가 정상으로 나오는 것을 확인했습니다. 그 뒤는 Gambatte에서만 확인했습니다.
 - 저장하고 껐다 켠 뒤 불러오기, 2인용 시작, 설정 메뉴를 확인했습니다.
 
 정상 난이도로 나라를 하나씩 차지해 통일까지 플레이한 것은 아니며, **실기 동작은 확인하지 않았습니다.** 문제를 발견하면 Issues에 알려 주세요. 스크린샷을 함께 올려 주시면 빨리 고칠 수 있습니다.

@@ -10,7 +10,7 @@
 ## 순서
 1. `cd tools`
 2. `python build.py` → 저장소 맨 위 폴더에 `Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc`를 만듭니다. MD5가 README의 결과 ROM과 같아야 합니다.
-3. 차분 파일: `xdelta3 -e -0 -S none -f -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc" Nobunaga_GB2_KO_v1.1.xdelta`
+3. 차분 파일: `xdelta3 -e -0 -S none -f -s "Nobunaga no Yabou - Game Boy Ban 2 (Japan) (SGB Enhanced) (GB Compatible).gbc" "Nobunaga no Yabou - Game Boy Ban 2 (Korean).gbc" Nobunaga_GB2_KO_v1.2.xdelta`
 
 ## 파일
 - `ko/msg0.txt`, `ko/msg1.txt`, `ko/fill.txt` — 번역한 메시지 (`번호|한국어`)
